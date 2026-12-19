@@ -1,0 +1,85 @@
+<!--
+  TEMPLATE: this repository is not an app on its own. In a new app, replace
+  UYGULAMA_ADI (app name) and REPO_ADI (repository name) and remove the notes in square brackets.
+-->
+
+# UYGULAMA_ADI
+
+[Türkçe](README.md)
+
+[One sentence: what it does and who it's for.]
+
+[Screenshot: light and dark themes side by side]
+
+**Free · No ads · No account · No data collection**
+
+## Download
+
+Get the latest version from the [Releases](https://github.com/nosub-apps/REPO_ADI/releases/latest) page.
+
+| Your device | File to download |
+|---|---|
+| Windows | `[file name]` |
+| macOS | `[file name]` |
+| Linux | `[file name]` |
+| Android | `[file name].apk` |
+
+## Installation
+
+### Windows
+
+1. Download the Windows file from the table above.
+2. Double-click it.
+3. [The warning that appears, why it appears and which button to press]
+
+### macOS
+
+[Steps]
+
+### Linux
+
+[Steps]
+
+### Android
+
+[Steps]
+
+### Why do I see a warning?
+
+[Why unsigned apps trigger a warning and how to check the file with SHA-256]
+
+## How to use it
+
+1. [First step]
+
+## Privacy
+
+- Data collected: none.
+- Internet access: [not used / which address, why, and what the other side sees]
+- Where settings are stored: on your device only.
+
+## Troubleshooting
+
+| Problem | Solution |
+|---|---|
+| [Symptom] | [What to do] |
+
+Not listed? [Open an issue](https://github.com/nosub-apps/REPO_ADI/issues/new/choose).
+
+## Built with
+
+| Technology | Why we chose it |
+|---|---|
+| [Name and version] | [One sentence] |
+
+## Building from source
+
+[Tools and commands for developers]
+
+## Contributing
+
+[Contributing guide](https://github.com/nosub-apps/.github/blob/main/CONTRIBUTING.en.md)
+
+## License
+
+[GPLv3](LICENSE)

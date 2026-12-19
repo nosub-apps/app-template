@@ -1,0 +1,29 @@
+# İşletim sistemi
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editörler
+.idea/
+.vscode/
+*.iml
+*.swp
+
+# Derleme çıktıları
+build/
+dist/
+out/
+*.log
+
+# Gizli dosyalar: repoya asla girmez
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+key.properties
+
+# Teknolojiye özel satırlar Aşama 2'de eklenecek
