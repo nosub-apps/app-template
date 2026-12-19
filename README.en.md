@@ -70,11 +70,26 @@ Not listed? [Open an issue](https://github.com/nosub-apps/REPO_ADI/issues/new/ch
 
 | Technology | Why we chose it |
 |---|---|
-| [Name and version] | [One sentence] |
+| Flutter 3.50 | One codebase builds the Windows, macOS, Linux and Android packages |
+| shared_preferences | Keeps your language and theme choice on your device only |
+| [App-specific] | [One sentence] |
 
 ## Building from source
 
-[Tools and commands for developers]
+You need [Flutter 3.50.3](https://docs.flutter.dev/get-started/install). Android builds also need JDK 17 and the Android SDK; Linux builds need `libgtk-3-dev` and `ninja-build`.
+
+```bash
+flutter pub get
+./scripts/check_translations.sh
+flutter test
+flutter run
+```
+
+To build a package: `flutter build linux` (or `windows`, `macos`, `apk`).
+
+### Publishing a release
+
+Start a release from **Actions → Surum → Run workflow** and enter the version number. The result is a draft release. Signing the APK needs four secrets: `ANDROID_KEYSTORE_BASE64`, `ANDROID_STORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`. If the signing key is lost, no update can ever be published for the app, so keep a backup somewhere safe.
 
 ## Contributing
 
