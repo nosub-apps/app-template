@@ -15,9 +15,13 @@ Standartlara ulaşamazsan bile şunlar her zaman geçerlidir:
 
 Commit mesajları Türkçe, Türkçe karaktersiz, kısa ve sade. Ortak yazar satırı ya da araç imzası eklenmez.
 
+## Yapı
+
+`lib/<özellik>/{domain,data,ui}`: iş mantığı `domain`'de, Flutter arayüzü olmadan test edilir. Renkler yalnızca `lib/theme/app_theme.dart`'ta, metinler `lib/l10n/*.arb`'de.
+
 ## Bu uygulama
 
 - Amaç: [tek cümle]
 - Kapsam dışı: [liste]
-- Çalıştırma: [komut]
-- Test: [komut]
+- Çalıştırma: `flutter run`
+- Test: `./scripts/check_translations.sh && flutter analyze && flutter test`

@@ -1,0 +1,12 @@
+{
+  "@@locale": "en",
+  "appTitle": "NoSub App",
+  "homeEmpty": "Nothing here yet. Open Settings to pick a language and theme.",
+  "settingsTitle": "Settings",
+  "languageSection": "Language",
+  "themeSection": "Theme",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "themeSystem": "Match system",
+  "settingsSaveError": "Couldn't save your settings. They'll apply until you close the app. Check that your device has free storage, then try again."
+}

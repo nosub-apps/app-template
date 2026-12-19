@@ -1,0 +1,12 @@
+{
+  "@@locale": "tr",
+  "appTitle": "NoSub Uygulaması",
+  "homeEmpty": "Burada henüz bir şey yok. Dil ve tema seçmek için Ayarlar'ı aç.",
+  "settingsTitle": "Ayarlar",
+  "languageSection": "Dil",
+  "themeSection": "Tema",
+  "themeLight": "Açık",
+  "themeDark": "Koyu",
+  "themeSystem": "Sistemle aynı",
+  "settingsSaveError": "Ayarlar kaydedilemedi. Uygulamayı kapatana kadar geçerli kalacaklar. Cihazında boş alan olduğunu kontrol edip yeniden dene."
+}

@@ -70,11 +70,26 @@ Listede yoksa [issue aç](https://github.com/nosub-apps/REPO_ADI/issues/new/choo
 
 | Teknoloji | Neden seçildi |
 |---|---|
-| [Ad ve sürüm] | [Tek cümle] |
+| Flutter 3.50 | Tek kod tabanından Windows, macOS, Linux ve Android paketi üretir |
+| shared_preferences | Dil ve tema seçimini yalnızca cihazda saklar |
+| [Uygulamaya özel] | [Tek cümle] |
 
 ## Kaynaktan derleme
 
-[Geliştiriciler için gereken araçlar ve komutlar]
+Gerekenler: [Flutter 3.50.3](https://docs.flutter.dev/get-started/install). Android için JDK 17 ve Android SDK, Linux için `libgtk-3-dev` ve `ninja-build`.
+
+```bash
+flutter pub get
+./scripts/check_translations.sh
+flutter test
+flutter run
+```
+
+Paket üretmek için: `flutter build linux` (ya da `windows`, `macos`, `apk`).
+
+### Sürüm yayımlama
+
+Sürümler **Actions → Surum → Run workflow** ile başlatılır; sürüm numarası girilir, sonuç taslak Release olur. APK imzası için şu dört secret gerekir: `ANDROID_KEYSTORE_BASE64`, `ANDROID_STORE_PASSWORD`, `ANDROID_KEY_ALIAS`, `ANDROID_KEY_PASSWORD`. İmzalama anahtarı kaybolursa uygulamanın güncellemesi yayımlanamaz; yedeğini güvenli bir yerde sakla.
 
 ## Katkı
 

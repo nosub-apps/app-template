@@ -26,4 +26,19 @@ out/
 *.pem
 key.properties
 
-# Teknolojiye özel satırlar Aşama 2'de eklenecek
+
+
+# Flutter
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/coverage/
+lib/l10n/gen/
+untranslated.json
+android/local.properties
+android/.gradle/
+android/app/upload-keystore.*
+**/Flutter/ephemeral/
+**/flutter/ephemeral/
+**/Pods/
