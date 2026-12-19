@@ -1,7 +1,7 @@
 # Çalışma talimatları
 
 Bu repo NoSub Apps'e ait tek bir uygulamadır. Başlamadan önce standartları oku:
-https://raw.githubusercontent.com/nosub-apps/merkez/main/STANDARTLAR.md
+https://raw.githubusercontent.com/nosub-apps/roadmap/main/STANDARTLAR.md
 
 Standartlara ulaşamazsan bile şunlar her zaman geçerlidir:
 
